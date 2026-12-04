@@ -47,7 +47,7 @@ class AudioRouteListener(
 
     /** 扫描当前是否有耳机类设备在线 */
     private fun hasAnyHeadphone(): Boolean =
-        audioManager.audioDevices[AudioDeviceInfo.TYPE_AUDIO_DEVICE_ALL]
+        audioManager.getDevices(AudioManager.GET_DEVICES_ALL)
             .mapNotNull { it.asHeadphoneType() }
             .isNotEmpty()
 

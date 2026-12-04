@@ -2,6 +2,7 @@ package com.example.headphonestats.data
 
 import android.content.Context
 import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.preferencesDataStore
@@ -28,7 +29,7 @@ class StatsRepository(private val context: Context) {
     private object Keys {
         val sessionStartEpoch = longPreferencesKey("session_start_epoch")
         val sessionStartDay = longPreferencesKey("session_start_day")
-        val running = longPreferencesKey("session_running")
+        val running = booleanPreferencesKey("session_running")
     }
 
     // ---- DataStore 读写 ----
