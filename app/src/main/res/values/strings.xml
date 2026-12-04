@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">耳机时长统计</string>
+    <string name="widget_name">耳机使用时长</string>
+    <string name="widget_update">更新</string>
+    <string name="notif_channel_stats">统计服务</string>
+    <string name="notif_channel_desc">耳机使用时长统计前台服务</string>
+    <string name="notif_tracking">正在统计耳机使用时长…</string>
+    <string name="today">今日</string>
+    <string name="this_week">本周</string>
+    <string name="total">累计</string>
+</resources>
