@@ -23,12 +23,12 @@ interface DailyUsageDao {
 
     /** 累加某个自然日的时长（upsert） */
     @Query("""
-        INSERT INTO DailyUsage (date, durationMs, bluetoothMs, wiredMs)
+        INSERT INTO daily_usage (date, durationMs, bluetoothMs, wiredMs)
         VALUES (:date, :deltaTotal, :deltaBt, :deltaWired)
         ON CONFLICT(date) DO UPDATE SET
-            durationMs  = DailyUsage.durationMs  + :deltaTotal,
-            bluetoothMs = DailyUsage.bluetoothMs + :deltaBt,
-            wiredMs     = DailyUsage.wiredMs     + :deltaWired
+            durationMs  = daily_usage.durationMs  + :deltaTotal,
+            bluetoothMs = daily_usage.bluetoothMs + :deltaBt,
+            wiredMs     = daily_usage.wiredMs     + :deltaWired
     """)
     suspend fun upsertAccumulate(
         date: String,
