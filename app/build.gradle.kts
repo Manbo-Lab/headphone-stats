@@ -26,7 +26,7 @@ android {
     signingConfigs {
         create("release") {
             // 由 CI（GitHub Actions）生成并提供；本地默认跳过
-            val ksFile = file("release.jks")
+            val ksFile = rootProject.file("release.jks")
             if (ksFile.exists() && !System.getenv("KEYSTORE_PASS").isNullOrEmpty()) {
                 storeFile = ksFile
                 storePassword = System.getenv("KEYSTORE_PASS")
